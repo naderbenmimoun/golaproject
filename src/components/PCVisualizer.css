@@ -1,0 +1,28 @@
+.pcv {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gray-50);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--gray-200);
+  padding: var(--sp-4);
+  min-height: 380px;
+}
+
+.pcv__svg {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  filter: drop-shadow(0 4px 16px rgba(0,0,0,0.08));
+  transition: var(--transition-slow);
+}
+
+.pcv__group {
+  transition: opacity 0.3s ease;
+  opacity: 0.6;
+}
+
+.pcv__group--active {
+  opacity: 1;
+}
